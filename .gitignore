@@ -1,0 +1,18 @@
+# Global Mac junk
+.DS_Store
+
+# Secrets (CRITICAL)
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+backend/.venv
+backend/venv
+
+# Node
+node_modules/
+dist/
+.plasmo/
+build/
